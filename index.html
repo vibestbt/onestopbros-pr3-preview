@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script id="phone-entry-selector">
+(() => {
+  // Select on entry, never during an open chat or a viewport resize.
+  const ua = navigator.userAgent;
+  const tablet = /iPad|Tablet/i.test(ua) || (/Android/i.test(ua) && !/Mobile/i.test(ua));
+  const handset = /iPhone|iPod|Windows Phone|Android.+Mobile/i.test(ua);
+  const narrowTouch = matchMedia('(max-width: 700px) and (pointer: coarse)').matches;
+  if (!tablet && (handset || navigator.userAgentData?.mobile || narrowTouch)) {
+    const next = new URL('./mobile.html', location.href);
+    next.search = location.search;
+    next.hash = location.hash;
+    location.replace(next.href);
+  }
+})();
+</script>
+<title>Living Property · One Stop Bros</title>
+<link rel="stylesheet" href="./assets/desktop-Bfphk7To.css" media="(width > 700px)">
+<link rel="stylesheet" href="data:text/css;base64,Kntib3gtc2l6aW5nOmJvcmRlci1ib3h9Ym9keXttYXJnaW46MDtiYWNrZ3JvdW5kOiNmNWYyZTk7Y29sb3I6IzIwMzIyOTtmb250LWZhbWlseToiSGVsdmV0aWNhIE5ldWUiLEFyaWFsLHNhbnMtc2VyaWZ9aGVhZGVyLGZvb3RlcntkaXNwbGF5OmZsZXg7YWxpZ24taXRlbXM6Y2VudGVyO3BhZGRpbmc6MCBjbGFtcCgyMHB4LDR2dyw3NnB4KX1oZWFkZXJ7aGVpZ2h0OjgwcHg7Z2FwOjIycHh9LmJyYW5ke2ZvbnQ6NjAwIDMxcHggR2VvcmdpYSxzZXJpZjtsZXR0ZXItc3BhY2luZzotMS44cHh9LmRvdCxoMSBzcGFue2NvbG9yOiNhYmJkNzd9LmRpdmlzaW9uLC5leWVicm93LGZvb3RlciwubGlnaHR7Zm9udC1zaXplOjExcHg7bGV0dGVyLXNwYWNpbmc6LjEzZW07dGV4dC10cmFuc2Zvcm06dXBwZXJjYXNlfS5kaXZpc2lvbntib3JkZXItbGVmdDoxcHggc29saWQgI2IzYmFhYztwYWRkaW5nLWxlZnQ6MjJweH0ubGlnaHR7bWFyZ2luLWxlZnQ6YXV0bztkaXNwbGF5OmZsZXg7YWxpZ24taXRlbXM6Y2VudGVyO2dhcDo5cHh9LmxpZ2h0IGl7d2lkdGg6MTBweDtoZWlnaHQ6MTBweDtiYWNrZ3JvdW5kOiNjN2ExNGY7Ym9yZGVyLXJhZGl1czo1MCV9bWFpbntwb3NpdGlvbjpyZWxhdGl2ZTtpc29sYXRpb246aXNvbGF0ZTttYXJnaW46MCAxNHB4O21pbi1oZWlnaHQ6NTYwcHg7aGVpZ2h0OmNhbGMoMTAwc3ZoIC0gMTMycHgpO2JhY2tncm91bmQ6IzIwMzIyOTtjb2xvcjp3aGl0ZTtvdmVyZmxvdzpoaWRkZW59LnNjZW5lLC5zY2VuZSBpbWcsLnNoYWRle3Bvc2l0aW9uOmFic29sdXRlO2luc2V0OjA7d2lkdGg6MTAwJTtoZWlnaHQ6MTAwJX0uc2NlbmUgaW1ne29iamVjdC1maXQ6Y292ZXI7dHJhbnNmb3JtLW9yaWdpbjp2YXIoLS1hbmNob3IsNjglIDY4JSk7dHJhbnNpdGlvbjp0cmFuc2Zvcm0gMXMgY3ViaWMtYmV6aWVyKC4yLC43LC4yNSwxKX0uZGV0YWlsIC5zY2VuZSBpbWd7dHJhbnNmb3JtOnNjYWxlKHZhcigtLXpvb20sMS42NSkpfS5zaGFkZXtiYWNrZ3JvdW5kOmxpbmVhci1ncmFkaWVudCgwZGVnLHJnYmEoMTQsMjYsMTcsLjgzKSx0cmFuc3BhcmVudCA1MyUpLGxpbmVhci1ncmFkaWVudCg5MGRlZyxyZ2JhKDEyLDI0LDE2LC4xNiksdHJhbnNwYXJlbnQgNjUlKX0uY2FwdGlvbntwb3NpdGlvbjphYnNvbHV0ZTtib3R0b206NyU7bGVmdDo0LjIlO21heC13aWR0aDo0OCV9LmV5ZWJyb3d7ZGlzcGxheTpmbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtnYXA6MTJweDtmb250LXdlaWdodDo2MDB9LmV5ZWJyb3c+c3BhbjpmaXJzdC1jaGlsZHt3aWR0aDozMnB4O2JvcmRlci10b3A6MXB4IHNvbGlkIGN1cnJlbnRDb2xvcn1oMXtmb250Om5vcm1hbCBjbGFtcCg1MnB4LDYuM3Z3LDExMnB4KS8xLjAyIEdlb3JnaWEsc2VyaWY7bGV0dGVyLXNwYWNpbmc6LS4wNjVlbTttYXJnaW46MTRweCAwfSNkZXNjcmlwdGlvbntmb250LXNpemU6MTZweDtsaW5lLWhlaWdodDoxLjU1O21hcmdpbjowO21heC13aWR0aDo0M2NofWJ1dHRvbntjdXJzb3I6cG9pbnRlcjtmb250OjUwMCAxNHB4IEFyaWFsLHNhbnMtc2VyaWY7bWluLWhlaWdodDo0NnB4fS5waW57cG9zaXRpb246YWJzb2x1dGU7dG9wOjYxJTtsZWZ0OjYzJTtkaXNwbGF5OmZsZXg7YWxpZ24taXRlbXM6Y2VudGVyO2dhcDoxMHB4O3BhZGRpbmc6NXB4IDE3cHggNXB4IDZweDtib3JkZXI6MXB4IHNvbGlkICNmZmY5O2JvcmRlci1yYWRpdXM6NDBweDtiYWNrZ3JvdW5kOiNmZmZkZjQ7Y29sb3I6IzIyMzMyODtib3gtc2hhZG93OjAgNHB4IDIycHggIzEyMjQxOTQ1fS5waW4gYntkaXNwbGF5OmdyaWQ7cGxhY2UtaXRlbXM6Y2VudGVyO2JvcmRlci1yYWRpdXM6NTAlO2JhY2tncm91bmQ6IzI2M2UyZDtjb2xvcjp3aGl0ZTt3aWR0aDozNHB4O2hlaWdodDozNHB4O2ZvbnQ6MjRweCBHZW9yZ2lhfS5waW46aG92ZXIsLnRvdWNoOmhvdmVye2JhY2tncm91bmQ6I2U3ZWRkYX0jYmFjaywudG91Y2h7Ym9yZGVyOjA7Ym9yZGVyLXJhZGl1czo0cHg7cGFkZGluZzowIDE2cHg7bWFyZ2luLXRvcDoxOHB4O2JhY2tncm91bmQ6I2Y1ZjJlOTtjb2xvcjojMjAzMjI5fS50b3VjaCxbaGlkZGVuXXtkaXNwbGF5Om5vbmUhaW1wb3J0YW50fWJ1dHRvbjpmb2N1cy12aXNpYmxle291dGxpbmU6M3B4IHNvbGlkICNmZmRlNzA7b3V0bGluZS1vZmZzZXQ6NHB4O2JveC1zaGFkb3c6MCAwIDAgNnB4ICMyNjNlMmR9Zm9vdGVye2hlaWdodDo1MnB4O2p1c3RpZnktY29udGVudDpzcGFjZS1iZXR3ZWVuO2ZvbnQtc2l6ZToxMHB4O2xldHRlci1zcGFjaW5nOi4wOWVtfQpAbWVkaWEobWF4LXdpZHRoOjcwMHB4KXtoZWFkZXJ7aGVpZ2h0OjY4cHg7Z2FwOjEycHh9LmRpdmlzaW9ue2Rpc3BsYXk6bm9uZX0uYnJhbmR7Zm9udC1zaXplOjI3cHh9bWFpbnttYXJnaW46MDtoZWlnaHQ6YXV0bzttaW4taGVpZ2h0OjA7b3ZlcmZsb3c6dmlzaWJsZTtiYWNrZ3JvdW5kOiNmNWYyZTk7Y29sb3I6IzIwMzIyOX0uc2NlbmV7cG9zaXRpb246cmVsYXRpdmU7aGVpZ2h0OjQ0c3ZoO21pbi1oZWlnaHQ6MjIwcHg7b3ZlcmZsb3c6aGlkZGVufS5zY2VuZSBpbWd7b2JqZWN0LXBvc2l0aW9uOjY1JSBjZW50ZXJ9LnNoYWRlLC5waW57ZGlzcGxheTpub25lfS5jYXB0aW9ue3Bvc2l0aW9uOnN0YXRpYzttYXgtd2lkdGg6bm9uZTtwYWRkaW5nOjI4cHggMjJweCAzNHB4fS5leWVicm93e21hcmdpbjowfWgxe2ZvbnQtc2l6ZTo1NnB4O21hcmdpbjoxNnB4IDB9I2Rlc2NyaXB0aW9ue2ZvbnQtc2l6ZToxNnB4fS50b3VjaDpub3QoW2hpZGRlbl0pe2Rpc3BsYXk6ZmxleCFpbXBvcnRhbnQ7YWxpZ24taXRlbXM6Y2VudGVyO2p1c3RpZnktY29udGVudDpzcGFjZS1iZXR3ZWVufS50b3VjaCwjYmFja3t3aWR0aDoxMDAlO21pbi1oZWlnaHQ6NTJweDtiYWNrZ3JvdW5kOiMyNjNlMmQ7Y29sb3I6d2hpdGV9LnRvdWNoOmhvdmVye2JhY2tncm91bmQ6IzM1NTEzZX1mb290ZXJ7Ym9yZGVyLXRvcDoxcHggc29saWQgI2NiZDBjMTtnYXA6MTZweDtmb250LXNpemU6OXB4fX0KQG1lZGlhKHByZWZlcnMtcmVkdWNlZC1tb3Rpb246cmVkdWNlKXsuc2NlbmUgaW1ne3RyYW5zaXRpb246bm9uZX19Cg==" media="(max-width:700px)">
+<style>.phone-layout{display:none}@media(max-width:700px){.desktop-layout{display:none}.phone-layout{display:block}}</style>
+  <script type="module" crossorigin src="./assets/desktop-BdOcb2bW.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/client-Bu1ofmju.js">
+  <link rel="stylesheet" crossorigin href="./assets/desktop-BqYJl2XU.css">
+</head><body>
+<div class="desktop-layout">
+<header>
+<span class="brand">One Stop Bros<em>.</em>
+</span>
+<small>
+<span class="sun">●</span> &nbsp; Afternoon</small>
+</header>
+<main class="track">
+<div class="stage">
+<div class="photo" role="img" aria-label="Afternoon sunlight on the estate lawn and limestone house">
+<img class="stage-static" src="./property/wide.webp" alt="" fetchpriority="high">
+<div id="property-motion"></div>
+</div>
+<div class="veil">
+</div>
+<section class="hero">
+<small>Living Property &nbsp; / &nbsp; One Stop Bros</small>
+<h1>A lawn that does<br>your home justice<em>.</em>
+</h1>
+<div class="actions">
+<button class="quote">Get a Quote ↗</button>
+<a class="link" href="#services">Explore Services ↓</a>
+</div>
+</section>
+<div class="areas" hidden aria-label="Property services">
+</div>
+<section class="service" hidden>
+<small>Explore services</small>
+<h2>Estate grounds.</h2>
+<p>Select the lawn marker to explore the care available here.</p>
+<button class="look" type="button" hidden aria-pressed="false">Look closer at the lawn</button>
+<button class="green openService">Get more info</button>
+</section>
+<span class="frame">Afternoon · Concept rendering</span>
+</div>
+<div id="services" class="anchor">
+</div>
+</main>
+<footer>
+<div>
+<span class="brand">One Stop Bros.</span>
+<p>Living Property &nbsp; / &nbsp; Property care</p>
+</div>
+<button class="green quote">Get a Quote ↗</button>
+</footer>
+<aside class="helper" hidden>
+<p class="hello" role="status">Hi, I’m the One Stop Bros online assistant. I’m here when you need me.</p>
+<button aria-label="Open One Stop Bros online assistant">
+<span class="avatar" aria-hidden="true">os</span>
+</button>
+</aside>
+<dialog aria-labelledby="chatTitle">
+<div class="bar">
+<span class="avatar" aria-hidden="true">os</span>
+<div>
+<small>One Stop Bros · AI assistant</small>
+<h2 id="chatTitle">Your quote</h2>
+</div>
+<button class="close" aria-label="Close quote chat">×</button>
+</div>
+<div class="context">
+<small>Quote for</small>
+<strong>
+</strong>
+<select hidden aria-label="Required service">
+<option value="">Choose a service</option>
+</select>
+</div>
+<section class="log" role="log" aria-label="Conversation">
+</section>
+<div class="reaction" role="status">
+<span class="dots" aria-hidden="true">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+</span>
+<span class="state">
+</span>
+</div>
+<form class="composer" autocomplete="off">
+<div class="options" hidden>
+<label>Phone (optional)<input class="phone-number" type="tel" maxlength="30" placeholder="Fictional number">
+</label>
+<small>Optional marketing</small>
+<label>
+<input type="checkbox" class="email-offers"> Email offers</label>
+<label class="sms" hidden>
+<input type="checkbox" class="text-offers"> Text offers</label>
+</div>
+<div class="row">
+<input maxlength="1500" aria-label="Sample reply" placeholder="Write a sample reply…">
+<button class="send">Send ↑</button>
+</div>
+<div class="row voice">
+<button type="button" class="minor note" aria-label="Record a simulated voice note">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+<rect x="9" y="2" width="6" height="12" rx="3"/>
+<path d="M5 10a7 7 0 0 0 14 0M12 17v5m-4 0h8"/>
+</svg>
+</button>
+<span class="recording" hidden>Recording demo <time>0:00</time>
+</span>
+<button type="button" class="minor stop" aria-label="Stop simulated recording" hidden>
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/>
+</svg>
+</button>
+</div>
+<div class="row submit" hidden>
+<button type="button" class="accept">Submit demo request</button>
+<button type="button" class="minor error">Preview error</button>
+</div>
+<button type="button" class="return" hidden>Return now</button>
+<p class="fine">Interactive preview · Fictional details only. No recording, saving, or sending.</p>
+</form>
+</dialog>
+</div>
+<div class="phone-layout"><header><span class="brand">One Stop Bros<span class="dot">.</span></span><span class="division">Property care</span><span class="light"><i></i> Afternoon</span></header>
+<main><div class="scene"><img id="estate" src="./property/front.webp" alt="Afternoon sun across a broad striped lawn, with mature trees and a limestone estate beyond."><div class="shade"></div><button class="pin enter" type="button"><b aria-hidden="true">+</b> Estate Lawn Care</button></div>
+<section class="caption" aria-labelledby="title"><p class="eyebrow"><span></span> <span id="section">Property overview</span></p><h1 id="title">Living Property<span>.</span></h1><p id="description">Explore the estate and discover how we care for its grounds.</p><button class="touch enter" type="button">Estate Lawn Care <span aria-hidden="true">↗</span></button><button id="back" hidden type="button">← &nbsp; Back to property</button></section></main>
+<footer><span>One Stop Bros &nbsp;/&nbsp; Living Property</span><span>Concept rendering</span></footer></div>
+</body></html>
